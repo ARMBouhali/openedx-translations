@@ -48,7 +48,6 @@
   "category.course-about.sidebar-social.social-sharing-email-subject": "{siteName} арқылы онлайн курстан өтіңіз",
   "category.course-about.sidebar-social.social-sharing-email-body": "Мен жаңа ғана {courseNumber} {courseName} арқылы {siteName} {url} тобына тіркелдім.",
   "category.course-about.sidebar-social.social-sharing-twitter-text": "Мен жаңа ғана {courseNumber} {courseName} арқылы {platformTwitter} {url} тобына тіркелдім.",
-  "category.catalog.home-page.view-courses-button": "Барлық курстарды көру",
   "catalog.home-page.title": "{siteName} қош келдіңіз",
   "catalog.home-page.subtitle": "Бұл жұмыс істейді! Open edX® платформасымен жұмыс істейді.",
   "catalog.home-page.search-placeholder": "Курс іздеңіз",

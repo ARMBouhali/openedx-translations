@@ -48,7 +48,6 @@
   "category.course-about.sidebar-social.social-sharing-email-subject": "აიღე ონლაინ კურსი {siteName}-დან",
   "category.course-about.sidebar-social.social-sharing-email-body": "ახლახანს ჩავირიცხე {courseNumber} {courseName}-ში {siteName} {url} -დან ",
   "category.course-about.sidebar-social.social-sharing-twitter-text": "ახლახანს ჩავირიცხე {courseNumber} {courseName}-ში {platformTwitter} {url} -დან ",
-  "category.catalog.home-page.view-courses-button": "",
   "catalog.home-page.title": "მოგესალმებით {siteName}-ში",
   "catalog.home-page.subtitle": "",
   "catalog.home-page.search-placeholder": "კურსის ძიება",

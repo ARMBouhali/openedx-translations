@@ -48,7 +48,6 @@
   "category.course-about.sidebar-social.social-sharing-email-subject": "在 {siteName} 上在线学习课程",
   "category.course-about.sidebar-social.social-sharing-email-body": "我刚通过 {siteName} {url} 选修了 {courseNumber} {courseName}",
   "category.course-about.sidebar-social.social-sharing-twitter-text": "我刚通过 {platformTwitter} {url} 选修了 {courseNumber} {courseName}",
-  "category.catalog.home-page.view-courses-button": "浏览所有课程",
   "catalog.home-page.title": "欢迎来到{siteName}",
   "catalog.home-page.subtitle": "它有效！由 Open edX® 平台提供支持",
   "catalog.home-page.search-placeholder": "查找课程",

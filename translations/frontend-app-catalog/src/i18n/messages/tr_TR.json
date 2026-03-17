@@ -48,7 +48,6 @@
   "category.course-about.sidebar-social.social-sharing-email-subject": "{siteName} platformu ile çevrimiçi bir ders al",
   "category.course-about.sidebar-social.social-sharing-email-body": "Ben sadece {siteName} {url} yardımıyla {courseNumber} {courseName} a kaydoldum",
   "category.course-about.sidebar-social.social-sharing-twitter-text": "Ben sadece {platformTwitter} {url} yardımıyla {courseNumber} {courseName} a kaydoldum",
-  "category.catalog.home-page.view-courses-button": "Tüm Dersleri Görüntüle",
   "catalog.home-page.title": "{siteName} platformuna hoş geldiniz",
   "catalog.home-page.subtitle": "Çalışıyor! İçinde Open edX® Platformu var",
   "catalog.home-page.search-placeholder": "Bir ders ara",

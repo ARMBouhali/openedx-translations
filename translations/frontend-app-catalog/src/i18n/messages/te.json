@@ -48,7 +48,6 @@
   "category.course-about.sidebar-social.social-sharing-email-subject": "ఆన్‌లైన్‌లో {siteName} తో కోర్సు తీసుకోండి",
   "category.course-about.sidebar-social.social-sharing-email-body": "నేను ఇప్పుడే {courseNumber} {siteName} ద్వారా {url} {courseName} లో నమోదు చేసుకున్నాను",
   "category.course-about.sidebar-social.social-sharing-twitter-text": "నేను ఇప్పుడే {courseNumber} {platformTwitter} ద్వారా {url} {courseName} లో నమోదు చేసుకున్నాను",
-  "category.catalog.home-page.view-courses-button": "అన్ని కోర్సులను వీక్షించండి",
   "catalog.home-page.title": "{siteName} కి స్వాగతం",
   "catalog.home-page.subtitle": "ఇది పనిచేస్తుంది! Open edX® ప్లాట్‌ఫారమ్ ద్వారా శక్తిని పొందింది",
   "catalog.home-page.search-placeholder": "కోర్సు కోసం శోధించండి",

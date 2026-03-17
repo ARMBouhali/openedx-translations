@@ -48,7 +48,6 @@
   "category.course-about.sidebar-social.social-sharing-email-subject": "ऑनलाईन  {siteName} के साथ एक पाठ्यक्रम चुनें",
   "category.course-about.sidebar-social.social-sharing-email-body": "मैंने अभी {courseNumber} {courseName} के माध्यम से {account}: {url} में दाखिला लिया है",
   "category.course-about.sidebar-social.social-sharing-twitter-text": "मैंने अभी {courseNumber} {courseName} के माध्यम से {account}: {url} में दाखिला लिया है",
-  "category.catalog.home-page.view-courses-button": "सभी पाठ्यक्रम देखें",
   "catalog.home-page.title": "{siteName} में आपका स्वागत है",
   "catalog.home-page.subtitle": "यह काम करता है! Open edX® प्लेटफ़ॉर्म द्वारा संचालित",
   "catalog.home-page.search-placeholder": "एक कोर्स के लिए खोजें",

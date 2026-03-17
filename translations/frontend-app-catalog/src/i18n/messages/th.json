@@ -48,7 +48,6 @@
   "category.course-about.sidebar-social.social-sharing-email-subject": "เรียนหลักสูตรด้วย  {siteName} ออนไลน์",
   "category.course-about.sidebar-social.social-sharing-email-body": "ฉันเพิ่งลงทะเบียนสำหรับ {courseNumber} {courseName} ผ่าน {siteName} {url}",
   "category.course-about.sidebar-social.social-sharing-twitter-text": "ฉันเพิ่งลงทะเบียนสำหรับ {courseNumber} {courseName} ผ่าน {platformTwitter} {url}",
-  "category.catalog.home-page.view-courses-button": "ดูหลักสูตรทั้งหมด",
   "catalog.home-page.title": "ยินดีต้อนรับสู่ {siteName}",
   "catalog.home-page.subtitle": "มันใช้งานได้! ขับเคลื่อนโดยแพลตฟอร์ม Open edX®",
   "catalog.home-page.search-placeholder": "ค้นหาหลักสูตร",

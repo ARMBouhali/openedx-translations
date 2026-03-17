@@ -48,7 +48,6 @@
   "category.course-about.sidebar-social.social-sharing-email-subject": "Apmeklējiet tiešsaistes kursu ar {siteName}",
   "category.course-about.sidebar-social.social-sharing-email-body": "Es tikko reģistrējos programmā {courseNumber} {courseName} līdz {siteName} {url}",
   "category.course-about.sidebar-social.social-sharing-twitter-text": "Es tikko reģistrējos programmā {courseNumber} {courseName} līdz {platformTwitter} {url}",
-  "category.catalog.home-page.view-courses-button": "Skatīt visus kursus",
   "catalog.home-page.title": "Laipni lūdzam vietnē {siteName}",
   "catalog.home-page.subtitle": "Tas darbojas! Darbina Open edX® platforma",
   "catalog.home-page.search-placeholder": "Meklējiet kursu",

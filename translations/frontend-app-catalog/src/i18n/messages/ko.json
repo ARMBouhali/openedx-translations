@@ -48,7 +48,6 @@
   "category.course-about.sidebar-social.social-sharing-email-subject": "{siteName} 온라인 코스 수강",
   "category.course-about.sidebar-social.social-sharing-email-body": "방금 {courseNumber} {courseName} 부터 {siteName} {url} 까지 등록했습니다.",
   "category.course-about.sidebar-social.social-sharing-twitter-text": "방금 {courseNumber} {courseName} 부터 {platformTwitter} {url} 까지 등록했습니다.",
-  "category.catalog.home-page.view-courses-button": "모든 코스 보기",
   "catalog.home-page.title": "{siteName} 에 오신 것을 환영합니다",
   "catalog.home-page.subtitle": "작동합니다! Open edX® 플랫폼으로 구동됩니다.",
   "catalog.home-page.search-placeholder": "코스 검색",

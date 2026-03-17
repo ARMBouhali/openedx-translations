@@ -48,7 +48,6 @@
   "category.course-about.sidebar-social.social-sharing-email-subject": "Пройти курс {siteName} онлайн",
   "category.course-about.sidebar-social.social-sharing-email-body": "Записался на курс {courseNumber} «{courseName}» на {siteName}: {url}",
   "category.course-about.sidebar-social.social-sharing-twitter-text": "Записался на курс {courseNumber} «{courseName}» на {platformTwitter}: {url}",
-  "category.catalog.home-page.view-courses-button": "Посмотреть все курсы",
   "catalog.home-page.title": "Добро пожаловать в {siteName}!",
   "catalog.home-page.subtitle": "Это работает! На платформе Open edX®",
   "catalog.home-page.search-placeholder": "Поиск курсов",

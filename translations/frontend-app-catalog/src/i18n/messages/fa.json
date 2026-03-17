@@ -48,7 +48,6 @@
   "category.course-about.sidebar-social.social-sharing-email-subject": "یک دوره آموزشی با {siteName} را بصورت آنلاین بگذرانید",
   "category.course-about.sidebar-social.social-sharing-email-body": "من به تازگی در {courseNumber} {courseName} از طریق {siteName} {url} ثبت نام کردم",
   "category.course-about.sidebar-social.social-sharing-twitter-text": "من به تازگی در {courseNumber} {courseName} از طریق {platformTwitter} {url} ثبت نام کردم",
-  "category.catalog.home-page.view-courses-button": "مشاهده تمام دوره‌ها",
   "catalog.home-page.title": "به {siteName} خوش آمدید",
   "catalog.home-page.subtitle": "کار می‌کند! با پلتفرم Open edX® قدرت گرفته است",
   "catalog.home-page.search-placeholder": "جستجوی دوره",

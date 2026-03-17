@@ -48,7 +48,6 @@
   "category.course-about.sidebar-social.social-sharing-email-subject": "{siteName}-da onlayn kurs götürün",
   "category.course-about.sidebar-social.social-sharing-email-body": "Mən indicə bu {siteName} {url} vasitəsilə {courseNumber} {courseName} qeydiyyatdan keçdim",
   "category.course-about.sidebar-social.social-sharing-twitter-text": "Mən indicə bu {platformTwitter} {url} vasitəsilə {courseNumber} {courseName} qeydiyyatdan keçdim",
-  "category.catalog.home-page.view-courses-button": "Bütün kurslara baxın",
   "catalog.home-page.title": "{siteName} kursuna xoş gəlmisiniz",
   "catalog.home-page.subtitle": "İşləyir! Open edX® Platforması ilə təmin edilir",
   "catalog.home-page.search-placeholder": "Bir kurs axtarın",

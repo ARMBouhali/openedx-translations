@@ -48,7 +48,6 @@
   "category.course-about.sidebar-social.social-sharing-email-subject": "འདིའི་ {siteName} ནང་གི་དྲ་ཐོག་སློབ་ཚན་ཞིག་ལོངས།",
   "category.course-about.sidebar-social.social-sharing-email-body": "I just enrolled in {courseNumber} {courseName} through {siteName} {url}",
   "category.course-about.sidebar-social.social-sharing-twitter-text": "I just enrolled in {courseNumber} {courseName} through {platformTwitter} {url}",
-  "category.catalog.home-page.view-courses-button": "སློབ་ཚན་ཆ་ཚང་སྟོན།",
   "catalog.home-page.title": "འདིར་ {siteName} ཕེབས་པར་དགའ་བསུ་ཞུ།",
   "catalog.home-page.subtitle": "",
   "catalog.home-page.search-placeholder": "སློབ་ཚན་ཞིག་ཚོལ།",

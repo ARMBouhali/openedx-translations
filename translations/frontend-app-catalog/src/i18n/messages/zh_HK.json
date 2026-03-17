@@ -48,7 +48,6 @@
   "category.course-about.sidebar-social.social-sharing-email-subject": "線上參加{siteName}課程",
   "category.course-about.sidebar-social.social-sharing-email-body": "我剛剛透過{siteName} {url}註冊了{courseNumber} {courseName}",
   "category.course-about.sidebar-social.social-sharing-twitter-text": "我剛剛透過{platformTwitter} {url}註冊了{courseNumber} {courseName}",
-  "category.catalog.home-page.view-courses-button": "查看所有課程",
   "catalog.home-page.title": "歡迎來到{siteName}",
   "catalog.home-page.subtitle": "它有效！由 Open edX® 平台提供支持",
   "catalog.home-page.search-placeholder": "搜尋課程",

@@ -48,7 +48,6 @@
   "category.course-about.sidebar-social.social-sharing-email-subject": "Merrni një kurs me {siteName} në internet",
   "category.course-about.sidebar-social.social-sharing-email-body": "Sapo u regjistrova në {courseNumber} {courseName} përmes {siteName} {url}",
   "category.course-about.sidebar-social.social-sharing-twitter-text": "Sapo u regjistrova në {courseNumber} {courseName} përmes {platformTwitter} {url}",
-  "category.catalog.home-page.view-courses-button": "Shikoni të gjitha kurset",
   "catalog.home-page.title": "Mirë se vini në {siteName}",
   "catalog.home-page.subtitle": "Funksionon! Mundësuar nga Platforma Open edX®",
   "catalog.home-page.search-placeholder": "Kërkoni për një kurs",

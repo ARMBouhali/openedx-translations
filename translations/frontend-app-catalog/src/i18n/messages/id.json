@@ -48,7 +48,6 @@
   "category.course-about.sidebar-social.social-sharing-email-subject": "Ikuti kursus dengan {siteName} online",
   "category.course-about.sidebar-social.social-sharing-email-body": "Saya baru saja mendaftar di {courseNumber} {courseName} melalui {siteName} {url}",
   "category.course-about.sidebar-social.social-sharing-twitter-text": "Saya baru saja mendaftar di {courseNumber} {courseName} melalui {platformTwitter} {url}",
-  "category.catalog.home-page.view-courses-button": "Tampilkan semua kursus",
   "catalog.home-page.title": "Selamat datang di {siteName}",
   "catalog.home-page.subtitle": "Berhasil! Didukung oleh Platform Open edX®",
   "catalog.home-page.search-placeholder": "Cari kursus",

@@ -48,7 +48,6 @@
   "category.course-about.sidebar-social.social-sharing-email-subject": "למד קורס זה באופן מקוון עם {siteName}",
   "category.course-about.sidebar-social.social-sharing-email-body": "נרשמתי עתה ל-{courseNumber} {courseName} דרך {siteName}: {url}",
   "category.course-about.sidebar-social.social-sharing-twitter-text": "נרשמתי עתה ל-{courseNumber} {courseName} דרך {platformTwitter}: {url}",
-  "category.catalog.home-page.view-courses-button": "צפה בכל הקורסים",
   "catalog.home-page.title": "ברוכים הבאים ל{siteName}",
   "catalog.home-page.subtitle": "זה עובד! מופעל על ידי פלטפורמת Open edX®",
   "catalog.home-page.search-placeholder": "חפש קורס",

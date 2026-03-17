@@ -48,7 +48,6 @@
   "category.course-about.sidebar-social.social-sharing-email-subject": "Realiza un curso online con  {siteName} ",
   "category.course-about.sidebar-social.social-sharing-email-body": "Acabo de inscribirme en el {courseNumber} {courseName} a través de {siteName} {url}",
   "category.course-about.sidebar-social.social-sharing-twitter-text": "Acabo de inscribirme en el {courseNumber} {courseName} a través de {platformTwitter} {url}",
-  "category.catalog.home-page.view-courses-button": "Ver todos los cursos",
   "catalog.home-page.title": "Bienvenido a la plataforma {siteName}",
   "catalog.home-page.subtitle": "¡Funciona! Impulsado por la plataforma Open edX®",
   "catalog.home-page.search-placeholder": "Buscar un curso",

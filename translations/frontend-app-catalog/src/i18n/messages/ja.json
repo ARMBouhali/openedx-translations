@@ -48,7 +48,6 @@
   "category.course-about.sidebar-social.social-sharing-email-subject": "{siteName}のオンラインコースを受講する",
   "category.course-about.sidebar-social.social-sharing-email-body": "{siteName} {url} を通じて{courseNumber} {courseName}に登録しました。",
   "category.course-about.sidebar-social.social-sharing-twitter-text": "{platformTwitter} {url} を通じて{courseNumber} {courseName}に登録しました。",
-  "category.catalog.home-page.view-courses-button": "すべてのコースを表示",
   "catalog.home-page.title": "{siteName}へようこそ",
   "catalog.home-page.subtitle": "動作しています！Open edX®プラットフォームによって提供されています。",
   "catalog.home-page.search-placeholder": "コースを検索",

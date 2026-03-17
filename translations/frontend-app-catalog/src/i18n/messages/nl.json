@@ -48,7 +48,6 @@
   "category.course-about.sidebar-social.social-sharing-email-subject": "Volg online een cursus met {siteName}",
   "category.course-about.sidebar-social.social-sharing-email-body": "Ik heb me zojuist ingeschreven voor {courseNumber} {courseName} tot en met {siteName} {url}",
   "category.course-about.sidebar-social.social-sharing-twitter-text": "Ik heb me zojuist ingeschreven voor {courseNumber} {courseName} tot en met {platformTwitter} {url}",
-  "category.catalog.home-page.view-courses-button": "Bekijk alle cursussen",
   "catalog.home-page.title": "Welkom bij {siteName}",
   "catalog.home-page.subtitle": "Het werkt! Aangedreven door het Open edX® Platform",
   "catalog.home-page.search-placeholder": "Zoek een cursus",

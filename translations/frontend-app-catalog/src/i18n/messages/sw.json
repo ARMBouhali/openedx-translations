@@ -48,7 +48,6 @@
   "category.course-about.sidebar-social.social-sharing-email-subject": "Pata kozi na {siteName} mtandaoni",
   "category.course-about.sidebar-social.social-sharing-email-body": "Nimejiandikisha hivi punde katika {courseNumber} {courseName} kupitia {siteName} {url}",
   "category.course-about.sidebar-social.social-sharing-twitter-text": "Nimejiandikisha hivi punde katika {courseNumber} {courseName} kupitia {platformTwitter} {url}",
-  "category.catalog.home-page.view-courses-button": "Tazama kozi zote",
   "catalog.home-page.title": "Karibu kwenye {siteName}",
   "catalog.home-page.subtitle": "Inafanya kazi! Inaendeshwa na Jukwaa la Open edX®",
   "catalog.home-page.search-placeholder": "Tafuta kozi",

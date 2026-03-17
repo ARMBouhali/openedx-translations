@@ -48,7 +48,6 @@
   "category.course-about.sidebar-social.social-sharing-email-subject": "Παρακολουθήστε ένα μάθημα με την {siteName} στο διαδίκτυο",
   "category.course-about.sidebar-social.social-sharing-email-body": "Μόλις εγγράφηκα στο μάθημα {courseNumber} {courseName} του {siteName}: {url}",
   "category.course-about.sidebar-social.social-sharing-twitter-text": "Μόλις εγγράφηκα στο μάθημα {courseNumber} {courseName} του {platformTwitter}: {url}",
-  "category.catalog.home-page.view-courses-button": "Δείτε όλα τα μαθήματα",
   "catalog.home-page.title": "Καλώς ήλθατε στο {siteName}",
   "catalog.home-page.subtitle": "Λειτουργεί! Με την υποστήριξη της πλατφόρμας Open edX®",
   "catalog.home-page.search-placeholder": "Αναζήτηση μαθήματος",

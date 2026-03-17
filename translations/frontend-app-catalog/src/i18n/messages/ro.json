@@ -48,7 +48,6 @@
   "category.course-about.sidebar-social.social-sharing-email-subject": "Faceți un curs cu {siteName} online",
   "category.course-about.sidebar-social.social-sharing-email-body": "Tocmai m-am înscris la {courseNumber} {courseName} până la {siteName} {url}",
   "category.course-about.sidebar-social.social-sharing-twitter-text": "Tocmai m-am înscris la {courseNumber} {courseName} până la {platformTwitter} {url}",
-  "category.catalog.home-page.view-courses-button": "Vizualizează toate cursurile",
   "catalog.home-page.title": "Bun venit la {siteName}",
   "catalog.home-page.subtitle": "Funcționează! Susținut de platforma Open edX®",
   "catalog.home-page.search-placeholder": "Caută un curs",

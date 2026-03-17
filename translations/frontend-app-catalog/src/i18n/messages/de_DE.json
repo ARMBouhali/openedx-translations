@@ -48,7 +48,6 @@
   "category.course-about.sidebar-social.social-sharing-email-subject": "Stelle einen Kurs durch {siteName} online",
   "category.course-about.sidebar-social.social-sharing-email-body": "Ich habe mich gerade eingeschrieben in {courseNumber} {courseName} mittels {siteName} {url}",
   "category.course-about.sidebar-social.social-sharing-twitter-text": "Ich habe mich gerade eingeschrieben in {courseNumber} {courseName} mittels {platformTwitter} {url}",
-  "category.catalog.home-page.view-courses-button": "Alle Kurse anzeigen",
   "catalog.home-page.title": "Willkommen bei {siteName}",
   "catalog.home-page.subtitle": "Es funktioniert! Angetrieben von der Open edX® Plattform",
   "catalog.home-page.search-placeholder": "Suche nach einem Kurs",

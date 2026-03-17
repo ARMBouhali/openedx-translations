@@ -48,7 +48,6 @@
   "category.course-about.sidebar-social.social-sharing-email-subject": "Tham gia khóa học trực tuyến với {siteName}",
   "category.course-about.sidebar-social.social-sharing-email-body": "Tôi vừa ghi danh {courseNumber} {courseName} đến {siteName} {url}",
   "category.course-about.sidebar-social.social-sharing-twitter-text": "Tôi vừa ghi danh {courseNumber} {courseName} đến {platformTwitter} {url}",
-  "category.catalog.home-page.view-courses-button": "Xem tất cả các khóa học",
   "catalog.home-page.title": "Chào mừng đến với {siteName}",
   "catalog.home-page.subtitle": "Nó hoạt động! Được hỗ trợ bởi Nền tảng Open edX®",
   "catalog.home-page.search-placeholder": "Tìm kiếm một khóa học",

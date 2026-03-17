@@ -48,7 +48,6 @@
   "category.course-about.sidebar-social.social-sharing-email-subject": "Neem 'n kursus met {siteName} aanlyn",
   "category.course-about.sidebar-social.social-sharing-email-body": "Ek het sopas ingeskryf vir {courseNumber} {courseName} tot {siteName} {url}",
   "category.course-about.sidebar-social.social-sharing-twitter-text": "Ek het sopas ingeskryf vir {courseNumber} {courseName} tot {platformTwitter} {url}",
-  "category.catalog.home-page.view-courses-button": "Bekyk alle kursusse",
   "catalog.home-page.title": "Welkom by {siteName}",
   "catalog.home-page.subtitle": "Dit werk! Aangedryf deur die Open edX® Platform",
   "catalog.home-page.search-placeholder": "Soek vir 'n kursus",

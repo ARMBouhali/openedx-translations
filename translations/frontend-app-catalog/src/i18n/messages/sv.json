@@ -48,7 +48,6 @@
   "category.course-about.sidebar-social.social-sharing-email-subject": "Ta en kurs med {siteName} online",
   "category.course-about.sidebar-social.social-sharing-email-body": "Jag har precis anmält mig till {courseNumber} {courseName} genom {siteName} {url}",
   "category.course-about.sidebar-social.social-sharing-twitter-text": "Jag har precis anmält mig till {courseNumber} {courseName} genom {platformTwitter} {url}",
-  "category.catalog.home-page.view-courses-button": "Visa alla kurser",
   "catalog.home-page.title": "Välkommen till {siteName}",
   "catalog.home-page.subtitle": "Det fungerar! Drivs av Open edX®-plattformen",
   "catalog.home-page.search-placeholder": "Sök kurs",
